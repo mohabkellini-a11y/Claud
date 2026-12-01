@@ -152,6 +152,7 @@ Fire protection strategy for spaces where downtime is not an option.
 #### Energy Storage Systems (NFPA 855)
 
 Fire protection and code compliance for battery energy storage systems.
+NFPA 855 battery storage
 
 #### Clean Agent Suppression (NFPA 2001)
 
@@ -452,11 +453,104 @@ What's Included
 
 - Smoke control studies: smoke control studies
 
+Battery storage project? See NFPA 855 engineering.
+
 Why It Matters
 
 ### Why PE-stamped matters
 
 Special hazard systems (clean agents, energy storage protection, mission-critical suppression) involve complex chemistry, physics, and code requirements. AHJs review these submittals closely. PE-stamped drawings from a Florida-licensed fire protection engineer show the reviewer that the system is engineered for the specific hazard.
+
+---
+Source: https://eversafe-fire.com/nfpa-855-battery-energy-storage-florida.html
+
+NFPA 855 · Florida
+
+## NFPA 855 engineering for battery storage in Florida
+
+You have a battery project. The AHJ wants a hazard mitigation analysis. We prepare it, seal it, and answer the review comments.
+
+Last updated: December 1, 2026
+
+### What changed in NFPA 855 (2026)
+
+- An HMA is now the default for most installations. The old 600 kWh threshold is gone.
+
+- A registered fire protection engineer must interpret the large-scale fire test results.
+
+- Explosion control now needs an NFPA 69 system. Venting alone is no longer enough.
+
+Which edition applies depends on your AHJ. We can check it for you on a free call.
+
+### What we do
+
+#### Hazard mitigation analysis (HMA)
+
+A site-specific analysis of thermal runaway, fire spread, and explosion risk. Sealed by a Florida PE.
+
+#### UL 9540A and fire test review
+
+We read the test data and write the sealed letter the AHJ asks for.
+
+#### Explosion control (NFPA 69 and 68)
+
+Design basis and calculations, with CFD modeling when the project needs it.
+
+#### AHJ submittal support
+
+We answer plan review comments on the NFPA 855 items.
+
+### Who we work with
+
+Solar and storage EPCs, electrical contractors, developers, data centers, and building owners adding batteries.
+
+### How it works
+
+-
+01
+Send your project info: battery model, site layout, and the UL 9540A report.
+
+-
+02
+We confirm the scope and send a fixed-fee proposal.
+
+-
+03
+We prepare and seal the package.
+
+-
+04
+We support you through plan review.
+
+### Free 30-minute calls
+
+#### Fire Code Consulting Call
+
+Bring one code question about a Florida project. We give you a straight answer, or tell you what it takes to get one.
+
+Book a Free Call
+
+#### NFPA 855 Battery Storage Call
+
+Bring your battery project. We go over which edition applies, whether you need an HMA, and what the AHJ will ask for.
+
+Book a Free Call
+
+On the booking form, pick your topic: Fire Code or NFPA 855.
+
+### FAQ
+
+#### Does every battery project in Florida need an HMA?
+
+It depends on the NFPA 855 edition and fire code your AHJ enforces. Under the 2026 edition, an HMA is the default for most installations. We can check your project on a free call.
+
+#### What do you need from us to start?
+
+The battery model, the site layout, and the full UL 9540A report. Ask your battery supplier for the full report, not the summary.
+
+#### Do you do the CFD and explosion work too?
+
+Yes, when the project needs it. We include it in the proposal so you know the full cost up front.
 
 ---
 Source: https://eversafe-fire.com/fire-code-consulting-florida.html
@@ -488,6 +582,22 @@ Why It Matters
 ### Why PE-stamped matters
 
 Code consulting carries weight when it is backed by a licensed professional engineer. Our equivalency reports and compliance studies bear a Florida PE seal, which gives AHJs confidence in the engineering basis of the analysis and strengthens your position in code discussions.
+
+### Free 30-minute calls
+
+#### Fire Code Consulting Call
+
+Bring one code question about a Florida project. We give you a straight answer, or tell you what it takes to get one.
+
+Book a Free Call
+
+#### NFPA 855 Battery Storage Call
+
+Bring your battery project. We go over which edition applies, whether you need an HMA, and what the AHJ will ask for.
+
+Book a Free Call
+
+On the booking form, pick your topic: Fire Code or NFPA 855.
 
 ---
 Source: https://eversafe-fire.com/hmis-inventory-statement-florida.html
