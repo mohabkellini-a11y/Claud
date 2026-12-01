@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://eversafe-fire.com/"
 PAGES = ["services.html", "pe-stamping-plan-review.html", "fire-sprinkler-system-design.html", "high-piled-storage-florida.html",
          "fire-alarm-system-design.html", "life-safety-plans-florida.html", "special-hazards-design-florida.html",
+         "nfpa-855-battery-energy-storage-florida.html",
          "fire-code-consulting-florida.html", "hmis-inventory-statement-florida.html", "maq-analysis-florida.html",
          "fire-smoke-modeling-florida.html", "smoke-studies-florida.html", "for-mep-firms.html", "for-general-contractors.html",
          "about.html", "faq.html"]

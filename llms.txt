@@ -26,6 +26,7 @@ You need an answer or a report.
 - [MAQ Analysis](https://eversafe-fire.com/maq-analysis-florida.html): Maximum Allowable Quantity analysis per IFC Table 5003.1.1.
 - [Fire & Smoke Modeling](https://eversafe-fire.com/fire-smoke-modeling-florida.html): Performance-based fire and smoke modeling.
 - [Smoke Control Studies](https://eversafe-fire.com/smoke-studies-florida.html): Smoke control rational analysis.
+- [NFPA 855 Battery Storage](https://eversafe-fire.com/nfpa-855-battery-energy-storage-florida.html): Hazard mitigation analysis, UL 9540A test review, and AHJ submittal support for battery energy storage projects in Florida. PE-sealed.
 
 ## Who We Serve
 - [For MEP Firms](https://eversafe-fire.com/for-mep-firms.html): For firms with no fire protection engineer on staff.
