@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copy partials/header.html, partials/footer.html and partials/contact.html into every page.
+"""Copy partials/header.html, footer.html, contact.html and chat.html into every page.
 
 Run from the repo root:   python3 tools/sync-partials.py
 Check only (no writes):   python3 tools/sync-partials.py --check
@@ -13,7 +13,7 @@ The link to the current page gets aria-current="page" in the header.
 import glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PARTS = {"HEADER": "header.html", "FOOTER": "footer.html", "CONTACT": "contact.html"}
+PARTS = {"HEADER": "header.html", "FOOTER": "footer.html", "CONTACT": "contact.html", "CHAT": "chat.html"}
 SKIP = ("google",)  # search engine verification files
 
 

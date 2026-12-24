@@ -1,5 +1,7 @@
 # EverSafe website: handoff plan
 
+Update 2026-12-24: the live server answered `not_configured`, so `GO-LIVE.md` step B was not done yet. Until it is, the upload area stays hidden, the forms use FormSubmit with a CAPTCHA, and `/api/quote.php` and `/api/proposal.php` answer 503.
+
 Written 2026-11-10. This file tells the next session what is done, what is left, and how to work.
 It does not go on the public website (`.htaccess` blocks `.md` files).
 
@@ -16,6 +18,9 @@ Read sections 1 to 4 before you touch a file.
 - **Header, footer and contact block are shared.** Edit `partials/header.html`, `partials/footer.html`, `partials/contact.html`, then run `python3 tools/sync-partials.py`. Never edit the text between `<!-- HEADER:START -->` and `<!-- HEADER:END -->` in a page (same for FOOTER and CONTACT). `thank-you/index.html` is not synced.
 - **When you change `styles.css` or `script.js`, raise the version number** in every page (`styles.css?v=9`, `script.js?v=7`). The server caches CSS and JS for one month.
 - A new page needs: the three marker pairs, a line in `sitemap.xml`, a line in `llms.txt`, and a link from the menu, the footer or another page.
+- **Prices live in two places:** `CONFIG` in `quote.js` and `EVS_PRICES` in `api/quote.php`. If the owner changes a price, change both and run `node tools/check-quote-api.js`.
+- **FAQ answers live in three places:** the text on `faq.html`, its `FAQPage` JSON-LD, and `chat.js`. After a change run `node tools/check-chat.js`.
+- `openapi.json` and `.well-known/openapi.json` must stay the same.
 - The owner reads English as a second language. Write to the owner in short, simple sentences.
 
 ## 2. Hard rules
@@ -27,7 +32,7 @@ Read sections 1 to 4 before you touch a file.
 4. **Do not change existing URLs or file names.** Keep the anchors on `services.html`: `#sprinkler`, `#alarm`, `#life-safety`, `#plan-review`, `#code-hazmat`, `#special-hazards`.
 5. **Florida only.** Do not mention other states.
 6. **No promise of permit approval** and no promise about AHJ speed.
-7. **No analytics, cookies, chat widgets or third-party scripts.**
+7. **No analytics, cookies, third-party chat tools or third-party scripts.** The site has its own small FAQ assistant (`chat.js`, `partials/chat.html`). It sends and stores nothing. It must never answer code or design questions.
 8. **Never invent facts.** No made-up clients, projects, numbers, dates, reviews or prices. If you need a fact, ask the owner.
 9. **No secrets in the repo.** `config.php`, passwords and the signing secret never get committed.
 10. The repo is public. Do not commit the owner's brief.
