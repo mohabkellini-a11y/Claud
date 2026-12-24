@@ -72,12 +72,12 @@ function evs_mkdir(string $dir): void {
     if (!is_dir($dir) && !@mkdir($dir, 0700, true) && !is_dir($dir)) evs_fail(500, 'storage');
 }
 
-/** Per-IP rate limit, stored in small files. $max hits per $window seconds. */
-function evs_rate_limit(string $bucket, int $max, int $window): void {
+/** Rate limit, stored in small files. $max hits per $window seconds, per IP. Pass $who to share one limit between all visitors. */
+function evs_rate_limit(string $bucket, int $max, int $window, ?string $who = null): void {
     $cfg = evs_config();
     $dir = $cfg['upload_dir'] . '/_rate';
     evs_mkdir($dir);
-    $file = $dir . '/' . $bucket . '-' . hash_hmac('sha256', evs_ip(), (string)$cfg['secret']) . '.json';
+    $file = $dir . '/' . $bucket . '-' . hash_hmac('sha256', $who ?? evs_ip(), (string)$cfg['secret']) . '.json';
     $fh = fopen($file, 'c+');
     if (!$fh) return;
     flock($fh, LOCK_EX);
