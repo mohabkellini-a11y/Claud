@@ -703,3 +703,6 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
   .chat-panel { right: 12px; bottom: 12px; }
 }
 @media print { .chat-open, .chat-panel { display: none !important; } }
+
+/* ---------- Booking page ---------- */
+.booking-frame { display: block; width: 100%; height: 760px; margin-top: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }

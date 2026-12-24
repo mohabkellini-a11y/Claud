@@ -32,7 +32,7 @@
     { id: "need", on: [[/\b(what do you need|need from me|to start|get started|how do i start|proposal|start)\b/, 3]],
       a: "A short description is enough to start: building type and size, location in Florida, the services you need, and your permit timeline. If you have plans, tell us. We usually reply with a fixed-fee proposal within one business day.", l: FORM },
     { id: "contact", on: [[/\b(contact|call|phone|email|talk|speak|human|person|someone|meeting|appointment|book)\b/, 3]],
-      a: "Call 386-837-4057, email info@eversafe-fire.com, or send the Request a Proposal form. We usually reply with a proposal within one business day.", l: FORM },
+      a: "Call 386-837-4057, email info@eversafe-fire.com, or send the Request a Proposal form. You can also book a free 30-minute call online.", l: ["Book a free call", "/book-a-call.html"] },
     { id: "codes", on: [[/\b(what|which) codes?\b/, 9]],
       a: "We design to the Florida Building Code and the NFPA standards it references, including NFPA 13, NFPA 72, NFPA 101, NFPA 80, NFPA 92, and NFPA 855, as they apply to each project.", l: ["Read the FAQ", "/faq.html"] }
   ];
