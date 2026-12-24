@@ -1,6 +1,6 @@
 # The /api folder: only the endpoint scripts answer. Library code is not reachable.
 Options -Indexes
-<FilesMatch "^(lib\.php|cleanup\.php)$">
+<FilesMatch "^(lib\.php|agent\.php|cleanup\.php)$">
   Require all denied
 </FilesMatch>
 RewriteEngine On

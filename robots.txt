@@ -1,40 +1,58 @@
 # EverSafe Fire Protection: the whole site is open to search engines and AI assistants.
-# /api/ holds form handlers only.
+# /api/ holds form handlers. The two endpoints for buyers' software are open: see /openapi.json.
 
 User-agent: *
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: GPTBot
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: ChatGPT-User
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: ClaudeBot
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: Claude-SearchBot
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: Google-Extended
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 User-agent: Bingbot
 Allow: /
+Allow: /api/quote.php
+Allow: /api/proposal.php
 Disallow: /api/
 
 Sitemap: https://eversafe-fire.com/sitemap.xml
