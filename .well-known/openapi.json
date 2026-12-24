@@ -1,0 +1,513 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "EverSafe Fire Protection quote and proposal API",
+    "version": "1.0.0",
+    "description": "For buyers and the software or AI assistants that act for them. EverSafe Fire Protection is a registered Florida engineering firm, FBPE Registry No. 40449. Florida projects only.\n\nInstant prices are only for PE review, sign and seal of existing fire alarm or fire sprinkler drawings. A quote is valid for 7 days. We confirm the price when we receive the drawings. All other services need a proposal request.\n\nBoth calls send contact details to EverSafe. Get the buyer's approval before each call. A quote is not an order and does not commit the buyer. No login or key is needed. Do not send test data.",
+    "contact": {
+      "name": "EverSafe Fire Protection",
+      "email": "info@eversafe-fire.com",
+      "url": "https://eversafe-fire.com/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://eversafe-fire.com"
+    }
+  ],
+  "security": [],
+  "externalDocs": {
+    "description": "Site guide for AI assistants",
+    "url": "https://eversafe-fire.com/llms.txt"
+  },
+  "paths": {
+    "/api/quote.php": {
+      "post": {
+        "operationId": "getInstantQuote",
+        "summary": "Get a fixed price for PE review, sign and seal",
+        "description": "Returns a price from the device or sprinkler head count, building type, add-on systems and turnaround. EverSafe receives a copy with the contact details, as with the quote tool on the website. Counts over 2,000 return type `custom` with no price.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QuoteRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "A price, or a custom quote notice.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Quote"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "A field is missing or not valid. See `fields`.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Use POST.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The request is too large.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Send application/json.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too many requests. Wait for the time in the Retry-After header.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "The service is not available now. Use the website, phone or email.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/proposal.php": {
+      "post": {
+        "operationId": "requestProposal",
+        "summary": "Request a fixed-fee proposal",
+        "description": "Sends a proposal request to EverSafe, with the same details as the Request a Proposal form. We reply by email, usually within one business day.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProposalRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Request received.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Received"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "A field is missing or not valid. See `fields`.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Use POST.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The request is too large.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Send application/json.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too many requests. Wait for the time in the Retry-After header.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "The service is not available now. Use the website, phone or email.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "The request was not sent. Call or email us.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "QuoteRequest": {
+        "type": "object",
+        "required": [
+          "service",
+          "count",
+          "name",
+          "company",
+          "email",
+          "project_city",
+          "buyer_approved"
+        ],
+        "properties": {
+          "service": {
+            "type": "string",
+            "enum": [
+              "fa",
+              "sp"
+            ],
+            "description": "fa: fire alarm drawings. sp: fire sprinkler drawings."
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000000,
+            "description": "Fire alarm: all initiating devices and notification appliances. Sprinkler: all heads in the scope of work.",
+            "examples": [
+              120
+            ]
+          },
+          "occupancy": {
+            "type": "string",
+            "enum": [
+              "std",
+              "hc",
+              "hr",
+              "st"
+            ],
+            "default": "std",
+            "description": "std: office, retail, school, other. hc: healthcare. hr: high-rise or ELSS upgrade. st: warehouse storage, ESFR or in-rack (sprinkler only)."
+          },
+          "addons": {
+            "type": "array",
+            "uniqueItems": true,
+            "default": [],
+            "items": {
+              "type": "string",
+              "enum": [
+                "voice",
+                "intf",
+                "dry",
+                "pump",
+                "stand"
+              ]
+            },
+            "description": "Also in the drawings. Fire alarm: voice (voice evacuation or mass notification), intf (smoke control, elevator recall or HVAC shutdown). Sprinkler: dry (dry or preaction), pump (fire pump), stand (standpipe)."
+          },
+          "speed": {
+            "type": "string",
+            "enum": [
+              "std",
+              "r48",
+              "r24"
+            ],
+            "default": "std",
+            "description": "std: 5 business days. r48: 48 hour rush. r24: 24 hour rush."
+          },
+          "name": {
+            "type": "string",
+            "description": "Contact person.",
+            "maxLength": 120,
+            "examples": [
+              "Pat Smith"
+            ]
+          },
+          "company": {
+            "type": "string",
+            "description": "Company name.",
+            "maxLength": 160,
+            "examples": [
+              "Example Alarm Co."
+            ]
+          },
+          "email": {
+            "type": "string",
+            "description": "Email for the reply.",
+            "format": "email",
+            "maxLength": 200,
+            "examples": [
+              "pat@example.com"
+            ]
+          },
+          "project_city": {
+            "type": "string",
+            "description": "Florida city of the project.",
+            "maxLength": 120,
+            "examples": [
+              "Orlando"
+            ]
+          },
+          "buyer_approved": {
+            "type": "boolean",
+            "const": true,
+            "description": "Must be true. Set it only after the buyer has approved sending these details to EverSafe."
+          }
+        }
+      },
+      "Quote": {
+        "type": "object",
+        "required": [
+          "ok",
+          "type",
+          "total",
+          "currency",
+          "message",
+          "next_step_url"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "const": true
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "instant",
+              "custom"
+            ]
+          },
+          "quote_id": {
+            "type": "string",
+            "description": "Quote number. Only for type instant."
+          },
+          "total": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Total price in US dollars. Null for type custom."
+          },
+          "currency": {
+            "type": "string",
+            "const": "USD"
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "amount"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "amount": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "valid_until": {
+            "type": "string",
+            "format": "date"
+          },
+          "details_received": {
+            "type": "boolean",
+            "description": "True if EverSafe received the copy by email."
+          },
+          "included": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "not_included": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "terms": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "next_step_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "ProposalRequest": {
+        "type": "object",
+        "required": [
+          "name",
+          "company",
+          "email",
+          "need",
+          "project_details",
+          "buyer_approved"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Contact person.",
+            "maxLength": 120,
+            "examples": [
+              "Pat Smith"
+            ]
+          },
+          "company": {
+            "type": "string",
+            "description": "Company name.",
+            "maxLength": 160,
+            "examples": [
+              "Example Alarm Co."
+            ]
+          },
+          "email": {
+            "type": "string",
+            "description": "Email for the reply.",
+            "format": "email",
+            "maxLength": 200,
+            "examples": [
+              "pat@example.com"
+            ]
+          },
+          "phone": {
+            "type": "string",
+            "description": "Optional.",
+            "maxLength": 40
+          },
+          "need": {
+            "type": "string",
+            "enum": [
+              "Review and seal",
+              "Design",
+              "Code and analysis",
+              "Not sure"
+            ]
+          },
+          "project_details": {
+            "type": "string",
+            "description": "Occupancy type, scope, Florida location and timeline.",
+            "maxLength": 5000
+          },
+          "buyer_approved": {
+            "type": "boolean",
+            "const": true,
+            "description": "Must be true. Set it only after the buyer has approved sending these details to EverSafe."
+          }
+        }
+      },
+      "Received": {
+        "type": "object",
+        "required": [
+          "ok",
+          "message"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "const": true
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "required": [
+          "ok",
+          "error"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "const": false
+          },
+          "error": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "fields": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

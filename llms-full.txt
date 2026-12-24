@@ -271,7 +271,19 @@ PE Seal · Florida
 
 EverSafe Fire Protection provides independent third-party plan review and PE sealing of fire sprinkler and fire alarm drawings for contractors and MEP firms. When your drawings need a Florida-licensed engineer's stamp to clear permitting, we review, correct, and seal them.
 
-Last updated: November 10, 2026
+Last updated: December 24, 2026
+
+### Fixed-fee PE seal for Florida shop drawings
+
+You already have fire sprinkler or fire alarm shop drawings. We review them, mark up code issues, and seal the compliant package for a fixed fee. You see the price before we start.
+
+- Fire sprinkler shop drawings and hydraulic calculations: the price is based on the number of heads
+
+- Fire alarm shop drawings and calculations: the price is based on the number of devices
+
+What changes the cost of PE review and seal
+
+How fast fire alarm plans can be stamped
 
 What's Included
 
@@ -624,7 +636,7 @@ For MEP Firms
 
 ## Fire protection engineering for MEP firms
 
-For MEP firms with no fire protection engineer on staff. We prepare or review the fire protection scope and seal it. You get sealed, permit-ready documents for Florida projects.
+For MEP firms with no fire protection engineer on staff. We prepare or review the fire protection scope and seal it. You get sealed, permit-ready documents for Florida projects, and a fixed-fee proposal, usually within one business day.
 
 ### What you can hand to us
 
@@ -646,7 +658,7 @@ We produce the drawings, calculations, model, or report, and coordinate with you
 
 Every document passes an internal quality review before it is signed and sealed for submittal. If the AHJ sends comments, we answer them and revise the drawings.
 
-### How we charge
+### Fixed-fee proposals for small MEP firms
 
 Per project, per sheet, or on an ongoing retainer. Send a project summary and you usually get a fixed-fee proposal within one business day.
 
@@ -673,6 +685,10 @@ We prepare sealed shop drawings for delegated-design submittals. The drawings ar
 
 Your sprinkler or alarm subcontractor made the drawings. We review them against NFPA 13, NFPA 72, and the FBC, mark up code issues, and seal the compliant package. Use the instant quote to see the price. Standard turnaround is 5 business days. 48 hour and 24 hour rush are available.
 
+### PE stamp on fire alarm drawings
+
+Need a fire protection engineer to stamp fire alarm drawings for a Florida project? Enter the number of devices in the instant quote and you see a fixed price online. See also how fast fire alarm plans can be stamped.
+
 ### Life safety plans
 
 We prepare life safety plan sheets and egress analysis for building permits and renovations.
@@ -684,6 +700,116 @@ We answer plan review comments and revise the drawings until the comments are cl
 ### Code questions during construction
 
 When a code question comes up on site, we give you a code analysis and a clear answer. See fire code consulting.
+
+---
+Source: https://eversafe-fire.com/pe-review-and-seal-cost-florida.html
+
+PE Seal · Florida
+
+## How much does PE review and seal cost in Florida?
+
+At EverSafe it is a fixed fee, based mainly on the number of sprinkler heads or fire alarm devices. The instant quote shows your price in under a minute, with 48 hour and 24 hour rush options.
+
+Last updated: December 24, 2026
+
+### What changes the price
+
+- System. Fire sprinkler drawings are priced by the number of heads. Fire alarm drawings are priced by the number of devices.
+
+- Size. The price goes up with the number of heads or devices.
+
+- Building type. Healthcare, high-rise, and warehouse storage projects cost more than an office, retail, or school project.
+
+- Add-on systems for sprinkler. Dry or preaction systems, fire pumps, and standpipes.
+
+- Add-on systems for fire alarm. Voice evacuation or mass notification, and smoke control, elevator recall, or HVAC shutdown.
+
+- Turnaround. 5 business days is standard. 48 hour and 24 hour rush cost more.
+
+### What the fee includes
+
+- PE review of your drawings and calcs against NFPA 13 or NFPA 72, the Florida Building Code, and the Florida Fire Prevention Code
+
+- One round of review comments
+
+- A digital Florida PE seal
+
+- One round of AHJ comment responses
+
+### What the fee does not include
+
+Design or drafting, site visits, field inspections, and AHJ fees. If you need drawings made, see fire sprinkler design or fire alarm design.
+
+### How to get your price
+
+Count the heads or devices. Enter the count, building type, and turnaround in the instant quote. The quote is valid for 7 days. We confirm the price when we receive the drawings. If the scope is different, we send a revised quote before work starts.
+
+Projects over 2,000 heads or devices need a look at the drawings first. We reply with a fixed price.
+
+### Related pages
+
+- Plan review and PE stamping
+
+- How fast can fire alarm plans be stamped?
+
+- Who can stamp fire sprinkler drawings?
+
+---
+Source: https://eversafe-fire.com/how-fast-fire-alarm-plans-stamped-florida.html
+
+PE Seal · Florida
+
+## How fast can fire alarm plans be stamped in Florida?
+
+EverSafe reviews and seals fire alarm plans in 5 business days. 48 hour and 24 hour rush are available, and the time starts when we receive a complete package.
+
+Last updated: December 24, 2026
+
+### When the time starts
+
+Turnaround starts when we receive a complete package. If something is missing, the time starts when we have it.
+
+### What to send
+
+- Device layout drawings
+
+- A complete riser diagram
+
+- Battery standby calculations
+
+- Notification appliance voltage-drop calculations
+
+- The sequence of operations
+
+- Device compatibility documentation
+
+Requirements vary between Florida jurisdictions. Check the AHJ's submittal checklist too.
+
+### What happens next
+
+- We review the plans against NFPA 72 and the Florida Building Code.
+
+- We mark up any code issues and send you the comments.
+
+- The code issues are corrected on the drawings.
+
+- We seal the compliant package.
+
+### Our time is not the permit time
+
+These times are for our review and seal only. The AHJ sets its own time for plan review and permits. If the AHJ sends comments, we answer them.
+
+### See the price for each turnaround
+
+The instant quote shows a fixed price for standard, 48 hour, and 24 hour turnaround. Enter the number of devices to start.
+
+### Related pages
+
+- When is a fire alarm plan review required?
+
+- How much does PE review and seal cost?
+
+- Fire alarm design
 
 ---
 Source: https://eversafe-fire.com/about.html
@@ -763,6 +889,8 @@ FAQs · Florida
 
 Answers to the questions Florida contractors, MEP firms, architects, and building owners ask us about fire protection engineering, permitting, and PE-stamped deliverables.
 
+Last updated: December 24, 2026
+
 #### Who can stamp fire sprinkler drawings in Florida?
 
 Only a professional engineer licensed in the State of Florida can sign and seal fire sprinkler drawings submitted for permit. Most Florida jurisdictions require the PE seal on sprinkler and fire alarm plans before they will issue a permit. EverSafe Fire Protection is a Florida-licensed fire protection engineering practice, and all of our drawing packages are PE-stamped and permit-ready.
@@ -774,6 +902,14 @@ A fire protection engineer designs the systems that detect, suppress, and contro
 #### How much does fire sprinkler system design cost?
 
 Design fees depend on building size, system complexity, and how complete the architectural and MEP backgrounds are. EverSafe works on a fixed-fee basis, so you know the price before we start. Send us your project details through our proposal form. We usually respond with a fixed-fee quote within one business day.
+
+#### How much does PE review and seal cost?
+
+It is a fixed fee. The price depends on the system, the number of devices or sprinkler heads, the building type, the add-on systems, and the turnaround you choose. The instant quote gives you the price in under a minute. We confirm it when we receive the drawings.
+
+#### How fast can you review and seal drawings?
+
+Standard turnaround is 5 business days. 48 hour and 24 hour rush are available. Turnaround starts when we receive a complete package.
 
 #### How long does fire alarm design take?
 
@@ -809,7 +945,7 @@ Our process includes permit support. If the AHJ sends comments, we answer them a
 
 #### How fast can I get a proposal?
 
-Usually within one business day. Submit the Request a Proposal form with your project details, call 386-837-4057, or email info@eversafe-fire.com. We respond with a fixed-fee quote and schedule.
+Usually within one business day. Submit the Request a Proposal form with your project details, call 386-837-4057, or email info@eversafe-fire.com. You can also book a free 30-minute call. We respond with a fixed-fee quote and schedule.
 
 #### How do I upload my drawings?
 

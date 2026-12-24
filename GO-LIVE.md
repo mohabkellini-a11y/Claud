@@ -49,6 +49,8 @@ Client files are saved in `eversafe-private/uploads/`. That folder is outside `p
 7. In File Manager, open `eversafe-private/uploads/`. There is one folder named like the quote ID.
 8. Open `https://eversafe-fire.com/api/lib.php` and `https://eversafe-fire.com/config.sample.php`. Both must show an error page, not code.
 
+9. Ask Claude to read `https://eversafe-fire.com/openapi.json`. It must open as text. Do not send test quotes to the API unless you want the email.
+
 If step 2 shows no upload area, `config.php` is missing, in the wrong folder, or the `secret` is shorter than 32 characters.
 
 ## Rollback

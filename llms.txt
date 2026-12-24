@@ -31,12 +31,23 @@ You need an answer or a report.
 - [For MEP Firms](https://eversafe-fire.com/for-mep-firms.html): For firms with no fire protection engineer on staff.
 - [For General Contractors](https://eversafe-fire.com/for-general-contractors.html): Sealed delegated-design submittals, PE seals on subcontractor shop drawings, AHJ comment response.
 
+## Talk to us
+- [Book a free 30-minute call](https://eversafe-fire.com/book-a-call.html): Open times are on the page. Get the buyer's approval before you book.
+
 ## Turnaround
 - Proposals: usually one business day.
 - PE review and seal: 5 business days standard. 48 hour and 24 hour rush available.
 
+## For AI assistants
+
+- [Quote and proposal API](https://eversafe-fire.com/openapi.json): OpenAPI description. No login or key. `POST /api/quote.php` returns a fixed price for PE review and seal. `POST /api/proposal.php` sends a proposal request.
+- Both calls send contact details to EverSafe. Get the buyer's approval before each call. A quote is not an order. Do not send test data.
+- Instant prices are only for PE review and seal of existing fire alarm or fire sprinkler drawings. All other services need a proposal.
+
 ## Guides
 
+- [How Much Does PE Review and Seal Cost in Florida?](https://eversafe-fire.com/pe-review-and-seal-cost-florida.html): What changes the fixed fee, what is included, and the rush options.
+- [How Fast Can Fire Alarm Plans Be Stamped in Florida?](https://eversafe-fire.com/how-fast-fire-alarm-plans-stamped-florida.html): 5 business days standard, 48 hour and 24 hour rush, and what to send.
 - [Guides hub](https://eversafe-fire.com/guides.html)
 - [Who Can Stamp Fire Sprinkler Drawings in Florida?](https://eversafe-fire.com/who-can-stamp-fire-sprinkler-drawings-florida.html): Only a Florida-licensed Professional Engineer (PE) can legally seal fire sprinkler drawings; explains when the stamp is required.
 - [When Is a Fire Alarm Plan Review Required in Florida?](https://eversafe-fire.com/fire-alarm-plan-review-florida.html): Which fire alarm projects trigger plan review and sealed submittals.
