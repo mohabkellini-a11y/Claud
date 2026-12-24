@@ -534,7 +534,7 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { margin: 24px 0 6px; font-size: 1.1rem; }
 .prose p + p { margin-top: 12px; }
-.prose ul { margin: 10px 0 0; padding-left: 22px; color: var(--slate); }
+.prose ul, .prose ol { margin: 10px 0 0; padding-left: 22px; color: var(--slate); }
 .prose li { margin-bottom: 6px; }
 .prose a:not(.btn):not(.card-link) { color: var(--red); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(195, 10, 43, .3); text-underline-offset: 4px; padding: 13px 6px; margin-inline: -6px; }
 .fact-list { list-style: none; padding: 0 !important; display: grid; gap: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }

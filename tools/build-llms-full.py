@@ -10,7 +10,7 @@ PAGES = ["services.html", "pe-stamping-plan-review.html", "fire-sprinkler-system
          "fire-alarm-system-design.html", "life-safety-plans-florida.html", "special-hazards-design-florida.html",
          "fire-code-consulting-florida.html", "hmis-inventory-statement-florida.html", "maq-analysis-florida.html",
          "fire-smoke-modeling-florida.html", "smoke-studies-florida.html", "for-mep-firms.html", "for-general-contractors.html",
-         "about.html", "faq.html"]
+         "pe-review-and-seal-cost-florida.html", "how-fast-fire-alarm-plans-stamped-florida.html", "about.html", "faq.html"]
 
 
 def text_of(page):
