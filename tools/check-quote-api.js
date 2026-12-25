@@ -48,6 +48,12 @@ const ok = (name, cond, info = '') => { n++; if (!cond) { bad++; console.log('FA
     ok('mail goes only to EverSafe', [...log.matchAll(/^To: (.*)$/gm)].every(m => m[1] === 'test@example.com'));
     ok('no injected header line', !/^Bcc:/m.test(log));
     clear(); let last; for (let i = 0; i < 21; i++) last = await post('/api/proposal.php', p); ok('rate limit', last.s === 429);
+    clear();
+    const lead = (b, o = 'https://eversafe-fire.com') => fetch(url('/api/lead.php'), { method: 'POST', headers: { Origin: o }, body: new URLSearchParams(b) }).then(x => x.status);
+    const L = { kind: 'quote', quote_id: 'EVS-Q261224-TEST', total: '$1,150', name: 'T', company: 'Lead Co', email: 'v@example.com', details: 'x' };
+    ok('lead alert', await lead(L) === 200); ok('lead needs contact', await lead({ ...L, email: '' }) === 400); ok('lead from another site', await lead(L, 'https://other.example') === 403);
+    const log2 = fs.readFileSync(path.join(tmp, 'uploads', '_mail.log'), 'utf8');
+    ok('lead goes to EverSafe', /Subject: Quote viewed EVS-Q261224-TEST: \$1,150, Lead Co/.test(log2) && !/^To: v@/m.test(log2));
     ok('library is not an endpoint', (await fetch(url('/api/agent.php'))).status === 404);
     ok('both API files are the same', fs.readFileSync(path.join(ROOT, 'openapi.json'), 'utf8') === fs.readFileSync(path.join(ROOT, '.well-known/openapi.json'), 'utf8'));
   } finally { php.kill(); fs.rmSync(tmp, { recursive: true, force: true }); }
