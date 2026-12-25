@@ -28,7 +28,7 @@
 
   // Upload and request endpoints (PHP on the same site). If they are not set up yet,
   // the upload area stays hidden and the tool works as before through FORM_ENDPOINT.
-  var API = { TOKEN: "/api/token.php", UPLOAD: "/api/upload.php", REQUEST: "/api/request.php" };
+  var API = { TOKEN: "/api/token.php", UPLOAD: "/api/upload.php", REQUEST: "/api/request.php", LEAD: "/api/lead.php" };
   var LIMITS = { file: 100 * 1024 * 1024, quote: 500 * 1024 * 1024, files: 20, chunk: 5 * 1024 * 1024,
                  types: ["pdf", "dwg", "dxf", "rvt", "zip", "jpg", "jpeg", "png"] };
 
@@ -151,6 +151,20 @@
       .replace(/EVS-Q[0-9A-Z-]+/g, "");
     if (key === lastLeadKey) return Promise.resolve();   // same details as the last copy: don't email twice
     lastLeadKey = key;
+    // 1) Our own server emails it. 2) If that fails, FormSubmit sends it, so the lead is not lost.
+    var own = new URLSearchParams();
+    own.append("kind", fields.quote_id ? "quote" : "custom");
+    ["quote_id", "total", "valid_until", "name", "company", "email", "project_city"].forEach(function(k){ own.append(k, fields[k] || ""); });
+    own.append("details", fields.quote || ("Service: " + fields.service + "\nCount: " + fields.count + "\n" + (fields.note || "")));
+    own.append("website", $("evs-website").value);
+    try {
+      return fetch(API.LEAD, { method: "POST", headers: { "Accept": "application/json" }, body: own, keepalive: true })
+        .then(function(r){ if (!r.ok) throw new Error("lead"); })
+        .catch(function(){ return sendLeadBackup(subject, fields); });
+    } catch (e) { return Promise.resolve(); }
+  }
+
+  function sendLeadBackup(subject, fields){
     var body = new URLSearchParams();
     body.append("_subject", subject); body.append("_template", "table"); body.append("_captcha", "false");
     Object.keys(fields).forEach(function(k){ body.append(k, fields[k]); });
