@@ -706,11 +706,19 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
 
 /* ---------- Trusted by (client logos) ---------- */
 .trusted { background: #fff; padding: clamp(36px, 4.5vw, 60px) 0; border-bottom: 1px solid var(--border); }
-.trusted-tag { margin-bottom: 22px; text-align: center; font-size: .85rem; font-weight: 600; line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; color: var(--slate); }
-/* The grid is 1px larger than the clip box, so lines show only between cells. */
-.client-clip { overflow: hidden; }
-.client-grid { list-style: none; padding: 0; margin: 0 -1px -1px 0; display: grid; grid-template-columns: repeat(4, 1fr); }
-.client-cell { height: 144px; padding: 16px 20px; display: flex; align-items: center; justify-content: center; border-right: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); }
+.trusted-tag { margin-bottom: clamp(20px, 2.5vw, 30px); text-align: center; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; color: var(--blue); }
+.client-loop { display: flex; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.client-row { list-style: none; padding: 0; margin: 0; flex: none; display: flex; animation: clientLoop 44s linear infinite; }
+.client-loop:hover .client-row { animation-play-state: paused; }
+.client-cell { flex: none; width: 280px; height: 144px; padding: 16px 20px; display: flex; align-items: center; justify-content: center; border-right: 1px solid var(--border-strong); }
 .client-cell img { max-width: 100%; height: auto; filter: grayscale(1); transition: filter .25s var(--ease); }
 .client-cell:hover img { filter: none; }
-@media (max-width: 760px) { .client-grid { grid-template-columns: repeat(2, 1fr); } .client-cell { height: 128px; padding: 12px 14px; } }
+@keyframes clientLoop { to { transform: translateX(-100%); } }
+@media (max-width: 700px) { .client-cell { width: 200px; height: 128px; padding: 12px 18px; } .client-row { animation-duration: 34s; } }
+/* Visitors who turn off motion see a still grid. */
+@media (prefers-reduced-motion: reduce) {
+  .client-loop { -webkit-mask-image: none; mask-image: none; }
+  .client-row { flex: 1; flex-wrap: wrap; justify-content: center; animation: none; }
+  .client-row[aria-hidden] { display: none; }
+  .client-cell { border-right: 0; }
+}

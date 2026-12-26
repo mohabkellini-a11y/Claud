@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <script>document.documentElement.classList.add("js");</script>
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=19" />
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -343,16 +343,27 @@
     <section class="trusted" aria-labelledby="trustedTitle">
       <div class="container">
         <h2 class="trusted-tag" id="trustedTitle">Trusted by</h2>
-        <div class="client-clip">
-          <ul class="client-grid">
-            <li class="client-cell"><img src="assets/clients/first-coast-alarm.png" alt="First Coast Alarm" width="92" height="92" loading="lazy" decoding="async" /></li>
-            <li class="client-cell"><img src="assets/clients/martin-commercial.png" alt="Martin Commercial" width="141" height="58" loading="lazy" decoding="async" /></li>
-            <li class="client-cell"><img src="assets/clients/larson-design-group.png" alt="Larson Design Group" width="149" height="60" loading="lazy" decoding="async" /></li>
-            <li class="client-cell"><img src="assets/clients/joiner-fire-sprinkler.png" alt="Joiner Fire Sprinkler Company" width="149" height="52" loading="lazy" decoding="async" /></li>
-            <li class="client-cell"><img src="assets/clients/secure-voltage-solutions.png" alt="Secure Voltage Solutions" width="97" height="84" loading="lazy" decoding="async" /></li>
-            <li class="client-cell"><img src="assets/clients/mangos-southern-kitchen.png" alt="Mangos Southern Kitchen and Bar" width="101" height="104" loading="lazy" decoding="async" /></li>
-            <li class="client-cell"><img src="assets/clients/city-of-oviedo.png" alt="City of Oviedo, Florida" width="232" height="56" loading="lazy" decoding="async" /></li>
-            <li class="client-cell"><img src="assets/clients/cornerstone-engineering-contracting.png" alt="Cornerstone Engineering and Contracting" width="109" height="100" loading="lazy" decoding="async" /></li>
+        <!-- The second row is a copy of the first, so the loop has no gap. Change both. -->
+        <div class="client-loop">
+          <ul class="client-row">
+            <li class="client-cell"><img src="assets/clients/first-coast-alarm.png" alt="First Coast Alarm" width="92" height="92" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/martin-commercial.png" alt="Martin Commercial" width="141" height="58" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/larson-design-group.png" alt="Larson Design Group" width="149" height="60" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/joiner-fire-sprinkler.png" alt="Joiner Fire Sprinkler Company" width="149" height="52" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/secure-voltage-solutions.png" alt="Secure Voltage Solutions" width="97" height="84" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/mangos-southern-kitchen.png" alt="Mangos Southern Kitchen and Bar" width="101" height="104" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/city-of-oviedo.png" alt="City of Oviedo, Florida" width="232" height="56" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/cornerstone-engineering-contracting.png" alt="Cornerstone Engineering and Contracting" width="109" height="100" decoding="async" /></li>
+          </ul>
+          <ul class="client-row" aria-hidden="true">
+            <li class="client-cell"><img src="assets/clients/first-coast-alarm.png" alt="" width="92" height="92" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/martin-commercial.png" alt="" width="141" height="58" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/larson-design-group.png" alt="" width="149" height="60" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/joiner-fire-sprinkler.png" alt="" width="149" height="52" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/secure-voltage-solutions.png" alt="" width="97" height="84" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/mangos-southern-kitchen.png" alt="" width="101" height="104" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/city-of-oviedo.png" alt="" width="232" height="56" decoding="async" /></li>
+            <li class="client-cell"><img src="assets/clients/cornerstone-engineering-contracting.png" alt="" width="109" height="100" decoding="async" /></li>
           </ul>
         </div>
       </div>
