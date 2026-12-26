@@ -711,11 +711,15 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
 .logo-marquee { display: flex; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 .logo-row { list-style: none; padding: 0; margin: 0; flex: none; display: flex; animation: logoMarquee 36s linear infinite; }
 .logo-card { flex: none; width: 240px; height: 136px; margin-right: 20px; padding: 18px 24px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; line-height: 1.4; color: var(--blue); background: #fff; border: 1px solid #fff; border-radius: var(--radius); }
-.logo-card img { max-width: 100%; max-height: 100px; object-fit: contain; }
+.logo-card img { width: auto; height: auto; max-width: 100%; max-height: 108px; object-fit: contain; }
 .logo-card.on-dark { background: var(--navy-900); border-color: rgba(255, 255, 255, .35); color: #fff; }
+.logo-card.on-black { background: #000; border-color: rgba(255, 255, 255, .35); padding: 0; overflow: hidden; }
+.logo-card.on-black img { max-height: 94%; }
+.logo-card.svs { background: #141414; }
+.logo-card.svs img { max-height: 100%; }
 .logo-marquee:hover .logo-row { animation-play-state: paused; }
 @keyframes logoMarquee { to { transform: translateX(-100%); } }
-@media (max-width: 700px) { .logo-card { width: 180px; height: 112px; margin-right: 14px; padding: 14px 16px; } .logo-card img { max-height: 82px; } .logo-row { animation-duration: 28s; } }
+@media (max-width: 700px) { .logo-card { width: 180px; height: 112px; margin-right: 14px; padding: 14px 16px; } .logo-card img { max-height: 88px; } .logo-card.on-black { padding: 0; } .logo-card.on-black img { max-height: 94%; } .logo-row { animation-duration: 28s; } }
 @media (prefers-reduced-motion: reduce) {
   .logo-row[aria-hidden] { display: none; }
   .logo-marquee { -webkit-mask-image: none; mask-image: none; }
