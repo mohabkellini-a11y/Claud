@@ -703,3 +703,13 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
   .chat-panel { right: 12px; bottom: 12px; }
 }
 @media print { .chat-open, .chat-panel { display: none !important; } }
+
+/* ---------- Trusted by (client logo grid) ---------- */
+.trusted { background: var(--surface); padding: clamp(56px, 7vw, 96px) 0; border-bottom: 1px solid var(--border); }
+.trusted-head { text-align: center; margin-bottom: clamp(30px, 4vw, 48px); }
+.logo-grid { list-style: none; padding: 0; max-width: 1100px; margin-inline: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.logo-cell { background: var(--surface); height: clamp(130px, 15vw, 176px); padding: 24px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; line-height: 1.4; color: var(--blue); transition: background .25s var(--ease); }
+.logo-cell:hover { background: var(--bg); }
+.logo-cell img { max-width: min(200px, 100%); max-height: 84px; object-fit: contain; }
+.logo-cell.on-dark, .logo-cell.on-dark:hover { background: var(--navy-800); color: #fff; }
+@media (max-width: 700px) { .logo-grid { grid-template-columns: repeat(2, 1fr); } .logo-cell { padding: 16px; } }
