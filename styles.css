@@ -713,6 +713,4 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
 .client-cell { height: 144px; padding: 16px 20px; display: flex; align-items: center; justify-content: center; border-right: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); }
 .client-cell img { max-width: 100%; height: auto; filter: grayscale(1); transition: filter .25s var(--ease); }
 .client-cell:hover img { filter: none; }
-.client-name { font-size: 1.3rem; font-weight: 700; line-height: 1.25; text-align: center; color: #2b2b2b; transition: color .25s var(--ease); }
-.client-cell:hover .client-name { color: var(--blue); }
-@media (max-width: 760px) { .client-grid { grid-template-columns: repeat(2, 1fr); } .client-cell { height: 128px; padding: 12px 14px; } .client-name { font-size: 1.15rem; } }
+@media (max-width: 760px) { .client-grid { grid-template-columns: repeat(2, 1fr); } .client-cell { height: 128px; padding: 12px 14px; } }
