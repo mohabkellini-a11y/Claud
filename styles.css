@@ -706,7 +706,8 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
 
 /* ---------- Trusted by (client logos) ---------- */
 .trusted { background: #fff; padding: clamp(36px, 4.5vw, 60px) 0; border-bottom: 1px solid var(--border); }
-.trusted-tag { margin-bottom: 22px; text-align: center; font-size: .85rem; font-weight: 600; line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; color: var(--slate); }
+.trusted-tag { margin-bottom: clamp(20px, 2.5vw, 30px); text-align: center; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; color: var(--blue); }
+.trusted-tag span { color: var(--red); }
 /* The grid is 1px larger than the clip box, so lines show only between cells. */
 .client-clip { overflow: hidden; }
 .client-grid { list-style: none; padding: 0; margin: 0 -1px -1px 0; display: grid; grid-template-columns: repeat(4, 1fr); }
