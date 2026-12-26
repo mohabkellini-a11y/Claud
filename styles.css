@@ -703,3 +703,14 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
   .chat-panel { right: 12px; bottom: 12px; }
 }
 @media print { .chat-open, .chat-panel { display: none !important; } }
+
+/* ---------- Trusted by (client logos) ---------- */
+.trusted { background: #fff; padding: clamp(36px, 4.5vw, 60px) 0; border-bottom: 1px solid var(--border); }
+.trusted-tag { margin-bottom: 22px; text-align: center; font-size: .85rem; font-weight: 600; line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; color: var(--slate); }
+/* The grid is 1px larger than the clip box, so lines show only between cells. */
+.client-clip { overflow: hidden; }
+.client-grid { list-style: none; padding: 0; margin: 0 -1px -1px 0; display: grid; grid-template-columns: repeat(4, 1fr); }
+.client-cell { height: 144px; padding: 16px 20px; display: flex; align-items: center; justify-content: center; border-right: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); }
+.client-cell img { max-width: 100%; height: auto; filter: grayscale(1); transition: filter .25s var(--ease); }
+.client-cell:hover img { filter: none; }
+@media (max-width: 760px) { .client-grid { grid-template-columns: repeat(2, 1fr); } .client-cell { height: 128px; padding: 12px 14px; } }
