@@ -711,8 +711,7 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
 .client-row { list-style: none; padding: 0; margin: 0; flex: none; display: flex; animation: clientLoop 44s linear infinite; }
 .client-loop:hover .client-row { animation-play-state: paused; }
 .client-cell { flex: none; width: 280px; height: 144px; padding: 16px 20px; display: flex; align-items: center; justify-content: center; border-right: 1px solid var(--border-strong); }
-.client-cell img { max-width: 100%; height: auto; filter: grayscale(1); transition: filter .25s var(--ease); }
-.client-cell:hover img { filter: none; }
+.client-cell img { max-width: 100%; height: auto; }
 @keyframes clientLoop { to { transform: translateX(-100%); } }
 @media (max-width: 700px) { .client-cell { width: 200px; height: 128px; padding: 12px 18px; } .client-row { animation-duration: 34s; } }
 /* Visitors who turn off motion see a still grid. */
