@@ -166,15 +166,6 @@
     });
   }
 
-  /* ---- Pause and play the client logos ---- */
-  var mqBtn = document.getElementById("marqueeToggle"), mq = document.getElementById("logoMarquee");
-  if (mqBtn && mq) {
-    mqBtn.addEventListener("click", function () {
-      var paused = mq.classList.toggle("paused");
-      mqBtn.textContent = paused ? "Play logos" : "Pause logos";
-    });
-  }
-
   /* ---- Smooth-scroll offset correction for sticky header ---- */
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
     link.addEventListener("click", function (e) {

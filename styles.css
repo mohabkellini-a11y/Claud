@@ -708,19 +708,16 @@ a.contact-method:hover span { text-decoration: underline; text-underline-offset:
 .trusted { background: var(--grad-blue); padding: clamp(48px, 6vw, 80px) 0; }
 .trusted-head { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-bottom: clamp(24px, 3vw, 36px); text-align: center; }
 .trusted-head h2 { color: #fff; }
-.marquee-toggle { display: none; margin: 14px auto 0; min-height: 44px; padding: 0 14px; color: #fff; font-size: .9rem; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
-.js .marquee-toggle { display: block; }
-.trusted :focus-visible { outline-color: #fff; }
 .logo-marquee { display: flex; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 .logo-row { list-style: none; padding: 0; margin: 0; flex: none; display: flex; animation: logoMarquee 36s linear infinite; }
 .logo-card { flex: none; width: 240px; height: 136px; margin-right: 20px; padding: 18px 24px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; line-height: 1.4; color: var(--blue); background: #fff; border: 1px solid #fff; border-radius: var(--radius); }
 .logo-card img { max-width: 100%; max-height: 100px; object-fit: contain; }
 .logo-card.on-dark { background: var(--navy-900); border-color: rgba(255, 255, 255, .35); color: #fff; }
-.logo-marquee:hover .logo-row, .logo-marquee.paused .logo-row { animation-play-state: paused; }
+.logo-marquee:hover .logo-row { animation-play-state: paused; }
 @keyframes logoMarquee { to { transform: translateX(-100%); } }
 @media (max-width: 700px) { .logo-card { width: 180px; height: 112px; margin-right: 14px; padding: 14px 16px; } .logo-card img { max-height: 82px; } .logo-row { animation-duration: 28s; } }
 @media (prefers-reduced-motion: reduce) {
-  .js .marquee-toggle, .logo-row[aria-hidden] { display: none; }
+  .logo-row[aria-hidden] { display: none; }
   .logo-marquee { -webkit-mask-image: none; mask-image: none; }
   .logo-row { flex: 1; flex-wrap: wrap; justify-content: center; gap: 16px; animation: none; }
   .logo-card { margin-right: 0; }
